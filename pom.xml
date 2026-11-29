@@ -34,7 +34,7 @@
         <project.scm.nameUrl>/JWebMP/Parent</project.scm.nameUrl>
         <project.scm.packages>/JWebMP/Packages</project.scm.packages>
 
-        <guicedee.version>2.7.0-SNAPSHOT</guicedee.version>
+        <guiced.version>2.7.0-SNAPSHOT</guiced.version>
         <jwebmp.version>2.0.3-SNAPSHOT</jwebmp.version>
         <ignore.moditect>true</ignore.moditect>
     </properties>
@@ -57,28 +57,28 @@
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>bom</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>vertx-bom</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>standalone-bom</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>fasterxml-bom</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>
@@ -86,7 +86,7 @@
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>tests-bom</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>
@@ -94,7 +94,7 @@
             <dependency>
                 <groupId>guiced.net</groupId>
                 <artifactId>apache-bom</artifactId>
-                <version>${guicedee.version}</version>
+                <version>${guiced.version}</version>
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>
