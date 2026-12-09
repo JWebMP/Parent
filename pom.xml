@@ -155,8 +155,6 @@
                     <exclude>**/*.md</exclude>
                     <exclude>**/*.md</exclude>
                     <exclude>**/package.json</exclude>
-                    <exclude>**/bower.json</exclude>
-                    <exclude>**/.bower.json</exclude>
                     <exclude>**/.gitignore</exclude>
                     <exclude>**/.jshint</exclude>
                     <exclude>**/.jshint</exclude>
